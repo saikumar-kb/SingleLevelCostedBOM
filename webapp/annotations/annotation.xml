@@ -57,6 +57,12 @@
                             <PropertyValue Property="Label" String="Royalty"/>
                             <PropertyValue Property="Value" Path="Royalty"/>
                         </Record>
+
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Royalty Description"/>
+                            <PropertyValue Property="Value" Path="Royalty_Desc"/>
+                        </Record>
+
                         <Record Type="UI.DataField">
                             <PropertyValue Property="Label" String="RoyAmt"/>
                             <PropertyValue Property="Value" Path="RoyaltyAmount"/>
@@ -167,6 +173,12 @@
                             <PropertyValue Property="Label" String="TariffValue_or_per" />
                             <PropertyValue Property="Value" Path="TariffValue_or_per"/>
                         </Record>
+
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Tariff Description" />
+                            <PropertyValue Property="Value" Path="Tarrif_desc"/>
+                        </Record>
+
                         <Record Type="UI.DataField">
                             <PropertyValue Property="Label" String="TariffValue" />
                             <PropertyValue Property="Value" Path="TariffValue"/>
@@ -179,6 +191,8 @@
                             <PropertyValue Property="Label" String="RoyaltyValue_or_per" />
                             <PropertyValue Property="Value" Path="RoyaltyValue_or_per"/>
                         </Record>
+
+
                         <Record Type="UI.DataField">
                             <PropertyValue Property="Label" String="RoyaltyValue" />
                             <PropertyValue Property="Value" Path="RoyaltyValue"/>
@@ -191,6 +205,12 @@
                             <PropertyValue Property="Label" String="SurchargeValue_or_per" />
                             <PropertyValue Property="Value" Path="SurchargeValue_or_per"/>
                         </Record>
+
+                        <Record Type="UI.DataField">
+                            <PropertyValue Property="Label" String="Surcharge Description" />
+                            <PropertyValue Property="Value" Path="Surcharge_desc"/>
+                        </Record>
+
                         <Record Type="UI.DataField">
                             <PropertyValue Property="Label" String="SurchargeValue" />
                             <PropertyValue Property="Value" Path="SurchargeValue"/>
